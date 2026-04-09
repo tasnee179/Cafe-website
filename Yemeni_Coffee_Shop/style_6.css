@@ -1,0 +1,132 @@
+/*Gerneral Styling*/
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f5f5dc;
+    color: #3e2723;
+    text-align: center;
+}
+/*Header*/
+header{
+    background-color: #8d6e63;
+    color: white;
+    /*--aligns the text horizontally in the center of its container.*/
+    text-align:center;
+    padding:15px 0;
+}
+nav {
+    background-color: #6d4c41;
+    padding: 10px;
+}
+nav ul {
+    list-style-type: none; /*remove bullet points from the list*/
+    padding: 0;
+    margin: 0;
+    display: flex;/*dislpaly items horizontally*/
+    justify-content: center;/* Centers the navigation items */
+}
+
+nav li {
+    margin: 0 15px; /* Adds space between items */
+}
+nav a {
+    color: white;
+    font-weight: bold;
+    padding: 10px 15px; /* Adds padding inside the links */
+    display: block; /* Makes the links clickable over the entire area */
+    background-color: #8d6e63;
+    border-radius: 5px; /* Rounds the corners of the links */
+}
+/*hover:select elements when you mouse over them*/
+nav a:hover {
+    background-color: #b71c1c;
+}
+/* Main Content */
+main {
+    padding: 20px;
+    max-width: 800px;
+    margin: auto;
+    /*he line-height sets the height of a line box in horizontal writing modes*/
+    line-height: 1.6; /* Adjusts line spacing for readability */
+}
+h1, h2, h3 {
+    color: #b71c1c;
+    font-family: 'Georgia', serif; /* Serif font for headings */
+}
+/* Images */
+img {
+    max-width: 100%;/* Ensures images do not overflow the container */
+    height: auto;
+    border-radius: 10px; /* Rounds the corners of the images */
+}
+a[href="#top"] {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 15px;
+    background-color: #b71c1c;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+a[href="#top"]:hover {
+    background-color: #8e0000;
+}
+/* Footer */
+footer {
+    background-color: #6d4c41;
+    color: white;
+    padding: 15px;
+    font-size: 14px;/* Smaller font size for footer */
+}
+/* Interactive Sections - Compact Coffee Tree Theme with Hex Colors */
+.widget {
+    background-color: #f3efe8; /* light parchment */
+    border: 1px solid #c2b280; /* dry leaf tone */
+    border-radius: 10px;
+    padding: 15px;
+    margin: 15px auto;
+    max-width: 500px;
+    box-shadow: 1px 1px 8px #625e4e; /* soft shadow */
+    text-align: left;
+    font-size: 14px;
+}
+
+.widget h2 {
+    font-size: 18px;
+    color: #4e342e; /* roasted bean brown */
+    margin-bottom: 8px;
+}
+
+.widget input,
+.widget select {
+    padding: 6px;
+    width: 100%;
+    margin-bottom: 8px;
+    border: 1px solid #8d6e63; /* coffee branch brown */
+    border-radius: 5px;
+    font-size: 14px;
+    background-color: #fffdfa; /* soft creamy white */
+    color: #3e2723; /* dark roast text */
+}
+
+.widget button {
+    background-color: #6f4e37; /* coffee bark */
+    color: #ffffff;
+    border: none;
+    padding: 8px 12px;
+    font-size: 14px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.widget button:hover {
+    background-color: #8b4513; /* richer, earthy brown */
+}
+
+.output {
+    font-weight: bold;
+    color: #33691e; /* coffee leaf green */
+    margin-top: 8px;
+}
